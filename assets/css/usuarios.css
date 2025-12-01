@@ -1,0 +1,574 @@
+.container[style*="margin-top: 2%"] {
+         margin-top: 1rem !important;
+         padding-left: 2rem !important;
+         padding-right: 2rem !important;
+         max-width: 90%;
+         margin-left: auto !important;
+         margin-right: auto !important;
+     }
+
+     /* Botones alineados a la derecha */
+     .d-flex.justify-content-start {
+         justify-content: flex-end !important;
+         gap: 10px;
+         margin-bottom: 0.5rem !important;
+     }
+
+     /* Separador más compacto */
+     hr.mt-3 {
+         width: 90% !important;
+         margin: 0.5rem auto !important;
+         border-top: 2px solid #ddd;
+     }
+
+     /* Contenedor de botones de reportes */
+     div[style*="margin-left: 25%"] {
+         margin: 0.5rem auto 1rem auto !important;
+         margin-left: 0 !important;
+         padding-left: 2rem !important;
+         padding-right: 2rem !important;
+         max-width: 90%;
+         display: flex;
+         justify-content: flex-end !important;
+         gap: 10px;
+     }
+
+     /* ===== TABLA MÁS ARRIBA ===== */
+
+     .container.table-responsive {
+         max-width: 90%;
+         margin: 1rem auto !important;
+         /* Reducido de 2rem a 1rem */
+         padding: 0 2rem;
+     }
+
+     .container.table-responsive .container.mb-3 {
+         margin-bottom: 0.5rem !important;
+     }
+
+     .container.table-responsive .container.mb-3 hr {
+         display: none;
+         /* Ocultar el HR extra dentro del contenedor */
+     }
+
+     .container:has(#example) {
+         max-width: 90%;
+         margin: 0 auto !important;
+         padding: 0 2rem;
+     }
+
+     #example_wrapper {
+         padding: 1rem;
+         background: white;
+         border-radius: 8px;
+         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+         margin-top: 0 !important;
+     }
+
+     /* ===== ICONOS DE ACCIONES OPTIMIZADOS ===== */
+
+     /* Columna de acciones */
+     #example tbody td:last-child {
+         white-space: nowrap;
+         width: 130px !important;
+         text-align: center;
+         padding: 0.5rem !important;
+     }
+
+     /* Contenedor de botones de acción */
+     .d-flex.gap-1 {
+         display: flex !important;
+         gap: 0.35rem !important;
+         justify-content: center;
+         align-items: center;
+     }
+
+     /* Botones de acción con tamaño óptimo */
+     .detalle-btn,
+     .editar-btn,
+     .eliminar-btn,
+     .reporte-btn {
+         padding: 0.35rem 0.6rem !important;
+         font-size: 0.875rem !important;
+         line-height: 1.2;
+         min-width: 35px;
+         height: 32px;
+         border: none;
+         border-radius: 4px;
+         transition: all 0.2s ease;
+         cursor: pointer;
+         display: inline-flex;
+         align-items: center;
+         justify-content: center;
+     }
+
+     /* Iconos dentro de los botones */
+     .detalle-btn i,
+     .editar-btn i,
+     .eliminar-btn i
+     .reporte-btn i {
+         font-size: 1rem;
+         line-height: 1;
+         margin: 0;
+     }
+
+     /* Colores específicos para cada botón */
+     .detalle-btn {
+         background-color: #17a2b8;
+         color: white;
+     }
+
+     .detalle-btn:hover {
+         background-color: #138496;
+         transform: translateY(-1px);
+         box-shadow: 0 2px 5px rgba(23, 162, 184, 0.3);
+     }
+
+     .editar-btn {
+         background-color: #ffc107;
+         color: #000;
+     }
+
+     .editar-btn:hover {
+         background-color: #e0a800;
+         transform: translateY(-1px);
+         box-shadow: 0 2px 5px rgba(255, 193, 7, 0.3);
+     }
+
+     .eliminar-btn {
+         background-color: #dc3545;
+         color: white;
+     }
+
+     .eliminar-btn:hover {
+         background-color: #c82333;
+         transform: translateY(-1px);
+         box-shadow: 0 2px 5px rgba(220, 53, 69, 0.3);
+     }
+
+     .reporte-btn {
+         background-color: #28a745;
+         color: white;
+     }
+
+     .reporte-btn:hover {
+         background-color: #28a746c9;
+         transform: translateY(-1px);
+         box-shadow: 0 2px 5px rgba(220, 53, 69, 0.3);
+     }
+
+     /* ===== BOTONES PRINCIPALES MEJORADOS ===== */
+
+     #btnAgregar {
+         padding: 0.6rem 1.2rem;
+         font-weight: 500;
+         border: none;
+         border-radius: 6px;
+         transition: all 0.3s ease;
+         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+     }
+
+     #btnAgregar:hover {
+         transform: translateY(-2px);
+         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+     }
+
+     /* Botones de reportes */
+     .btn-success,
+     .btn-primary,
+     .btn-danger {
+         padding: 0.6rem 1.2rem;
+         font-weight: 500;
+         border-radius: 6px;
+         transition: all 0.3s ease;
+         box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+     }
+
+     /* ===== DATATABLE - BÚSQUEDA Y CONTROLES ===== */
+
+     .dataTables_wrapper .dataTables_filter {
+         float: none !important;
+         text-align: right !important;
+         margin-bottom: 0.75rem;
+     }
+
+     .dataTables_wrapper .dataTables_length {
+         float: left !important;
+     }
+
+     .dataTables_wrapper .row:first-child {
+         display: flex;
+         justify-content: space-between;
+         align-items: center;
+         margin-bottom: 0.75rem;
+     }
+
+     .dataTables_wrapper .dataTables_filter input {
+         width: 250px;
+         padding: 0.4rem 0.8rem;
+         border: 1px solid #ddd;
+         border-radius: 4px;
+         font-size: 0.9rem;
+     }
+
+     .dataTables_wrapper .dataTables_filter label {
+         font-weight: 500;
+         color: #333;
+         margin-bottom: 0;
+     }
+
+     .dataTables_wrapper .dataTables_length select {
+         padding: 0.25rem 0.5rem;
+         border: 1px solid #ddd;
+         border-radius: 4px;
+         margin: 0 0.5rem;
+     }
+
+     /* ===== TABLA GENERAL ===== */
+
+     #example {
+         width: 100% !important;
+         margin-top: 0 !important;
+     }
+
+     #example th,
+     #example td {
+         vertical-align: middle;
+         padding: 0.75rem;
+     }
+
+     #example thead th {
+         background-color: #f8f9fa;
+         border-bottom: 2px solid #dee2e6;
+         font-weight: 600;
+     }
+
+     /* ===== RESPONSIVE TABLETS ===== */
+     @media (max-width: 992px) {
+
+         .container[style*="margin-top: 2%"],
+         div[style*="margin-left: 25%"] {
+             max-width: 95%;
+             padding-left: 1rem !important;
+             padding-right: 1rem !important;
+         }
+
+         .container.table-responsive,
+         .container:has(#example) {
+             max-width: 95%;
+             padding: 0 1rem;
+         }
+
+         .dataTables_wrapper .dataTables_filter input {
+             width: 200px;
+         }
+
+         hr.mt-3 {
+             width: 95% !important;
+         }
+     }
+
+     /* ===== RESPONSIVE MÓVILES ===== */
+     @media (max-width: 768px) {
+
+         /* Espaciado reducido en móvil */
+         .container[style*="margin-top: 2%"] {
+             margin-top: 0.5rem !important;
+             padding-left: 10px !important;
+             padding-right: 10px !important;
+             max-width: 100%;
+         }
+
+         /* Botones en columna alineados a la derecha */
+         .d-flex.justify-content-start {
+             flex-direction: column;
+             align-items: flex-end !important;
+             gap: 0.5rem !important;
+         }
+
+         #btnAgregar {
+             width: auto;
+             min-width: 200px;
+         }
+
+         /* Separador */
+         hr.mt-3 {
+             margin: 0.5rem auto !important;
+             width: 100% !important;
+         }
+
+         /* Botones de reportes */
+         div[style*="margin-left: 40%"] {
+             flex-direction: column;
+             align-items: flex-end !important;
+             gap: 0.5rem;
+             padding-left: 10px !important;
+             padding-right: 10px !important;
+             margin: 0.5rem auto 0.75rem auto !important;
+         }
+
+         div[style*="margin-left: 25%"] .btn {
+             width: auto;
+             min-width: 200px;
+         }
+
+         /* Tabla */
+         .container.table-responsive {
+             max-width: 100%;
+             padding: 0 10px;
+             margin: 0.5rem auto !important;
+         }
+
+         .container:has(#example) {
+             max-width: 100%;
+             padding: 0 10px;
+         }
+
+         #example_wrapper {
+             padding: 0.5rem;
+         }
+
+         /* Botones de acción en móvil */
+         .detalle-btn,
+         .editar-btn,
+         .eliminar-btn {
+             padding: 0.25rem 0.45rem !important;
+             font-size: 0.8rem !important;
+             min-width: 30px;
+             height: 28px;
+         }
+
+         .detalle-btn i,
+         .editar-btn i,
+         .eliminar-btn i {
+             font-size: 0.9rem;
+         }
+
+         #example tbody td:last-child {
+             width: 110px !important;
+         }
+
+         .d-flex.gap-1 {
+             gap: 0.25rem !important;
+         }
+
+         /* DataTable controls */
+         .dataTables_wrapper .row:first-child {
+             flex-direction: column;
+             align-items: stretch;
+             margin-bottom: 0.5rem;
+         }
+
+         .dataTables_wrapper .dataTables_filter {
+             text-align: left !important;
+             margin-top: 0.5rem;
+             order: 2;
+         }
+
+         .dataTables_wrapper .dataTables_length {
+             order: 1;
+         }
+
+         .dataTables_wrapper .dataTables_filter input {
+             width: 100%;
+         }
+
+         #example th,
+         #example td {
+             padding: 0.5rem;
+             font-size: 0.85rem;
+         }
+     }
+
+     /* ===== RESPONSIVE MÓVILES PEQUEÑOS ===== */
+     @media (max-width: 576px) {
+         .container[style*="margin-top: 2%"] {
+             margin-top: 0.25rem !important;
+             padding-left: 5px !important;
+             padding-right: 5px !important;
+         }
+
+         .d-flex.justify-content-start {
+             align-items: stretch !important;
+         }
+
+         #btnAgregar {
+             width: 100%;
+             min-width: auto;
+         }
+
+         div[style*="margin-left: 25%"] {
+             align-items: stretch !important;
+             padding-left: 5px !important;
+             padding-right: 5px !important;
+             margin: 0.25rem auto 0.5rem auto !important;
+         }
+
+         div[style*="margin-left: 25%"] .btn {
+             width: 100%;
+             min-width: auto;
+         }
+
+         .container.table-responsive,
+         .container:has(#example) {
+             padding: 0 5px;
+             margin: 0.25rem auto !important;
+         }
+
+         #example_wrapper {
+             padding: 0.25rem;
+         }
+
+         .detalle-btn,
+         .editar-btn,
+         .eliminar-btn {
+             padding: 0.2rem 0.35rem !important;
+             font-size: 0.75rem !important;
+             min-width: 28px;
+             height: 26px;
+         }
+
+         .detalle-btn i,
+         .editar-btn i,
+         .eliminar-btn i {
+             font-size: 0.85rem;
+         }
+
+         #example tbody td:last-child {
+             width: 100px !important;
+         }
+
+         #example th,
+         #example td {
+             padding: 0.4rem;
+             font-size: 0.8rem;
+         }
+     }
+
+     /* ===== MEJORAS ADICIONALES ===== */
+
+     /* Paginación */
+     .dataTables_wrapper .dataTables_info {
+         padding-top: 0.75rem;
+         color: #666;
+         font-size: 0.9rem;
+     }
+
+     .dataTables_wrapper .dataTables_paginate {
+         padding-top: 0.75rem;
+     }
+
+     .dataTables_wrapper .dataTables_paginate .paginate_button {
+         padding: 0.4rem 0.65rem;
+         margin: 0 2px;
+         border-radius: 4px;
+         border: 1px solid #ddd;
+         font-size: 0.9rem;
+     }
+
+     .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+         background: #007bff;
+         color: white !important;
+         border-color: #007bff;
+     }
+
+     .dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+         background: #f8f9fa;
+         border-color: #dee2e6;
+         color: #333 !important;
+     }
+
+     /* Scroll suave */
+     html {
+         scroll-behavior: smooth;
+     }
+
+     /* Prevenir selección de texto en botones */
+     .btn {
+         user-select: none;
+         -webkit-user-select: none;
+         -moz-user-select: none;
+     }
+
+     /* Focus visible para accesibilidad */
+     .detalle-btn:focus,
+     .editar-btn:focus,
+     .eliminar-btn:focus {
+         outline: 2px solid #0d6efd;
+         outline-offset: 2px;
+     }
+
+     /* Eliminar espacios innecesarios */
+     body>.container {
+         margin-bottom: 0.5rem;
+     }
+
+     /* DataTable scrollX para móviles */
+     @media (max-width: 768px) {
+         .dataTables_wrapper {
+             overflow-x: auto;
+         }
+
+         #example {
+             min-width: 650px;
+         }
+     }
+
+     /* Mejorar apariencia de las imágenes */
+     .position-relative img {
+         border: 2px solid #dee2e6;
+         border-radius: 8px;
+         transition: transform 0.2s, box-shadow 0.2s;
+     }
+
+     .position-relative img:hover {
+         transform: scale(1.05);
+         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     }
+
+     .position-relative .btn-danger {
+         border-radius: 50%;
+         opacity: 0.8;
+         transition: opacity 0.2s;
+     }
+
+     .position-relative .btn-danger:hover {
+         opacity: 1;
+         transform: scale(1.1);
+     }
+
+     /* Animación de carga */
+     #imagePreview,
+     #editImagePreview {
+         min-height: 50px;
+     }
+
+     /* Estilos para gestión de imágenes */
+     #imagenesActuales,
+     #editImagePreview,
+     #imagePreview {
+         min-height: 80px;
+     }
+
+     .position-relative img {
+         transition: transform 0.2s, box-shadow 0.2s;
+     }
+
+     .position-relative img:hover {
+         transform: scale(1.05);
+         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+     }
+
+     .position-relative .btn-danger {
+         transition: all 0.2s;
+     }
+
+     .position-relative .btn-danger:hover {
+         transform: scale(1.1);
+     }
+
+     /* Badge para nuevas imágenes */
+     .badge.bg-success {
+         font-size: 0.6rem !important;
+         padding: 2px 6px;
+     }
